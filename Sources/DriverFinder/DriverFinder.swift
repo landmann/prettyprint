@@ -80,7 +80,7 @@ enum DriverFinderKey {
 
 enum DriverFinder {
     static let routeDefaultsKey = "driverFinderRoute"
-    private static let anthropicModel = "claude-opus-5-5"
+    private static let anthropicModel = "claude-opus-5-6"
     private static let openAIModel = "gpt-6-astra"
     private static let lookupTimeout: TimeInterval = 240
 
